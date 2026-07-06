@@ -1,5 +1,30 @@
-template-repository (1.0-1) unstable; urgency=medium
+ruyi (0.50.0-1~bpo13+1) trixie-backports; urgency=medium
 
-  * Initial release
+  * Rebuild for trixie-backports.
 
- -- Tsic404 <liuheng@deepin.org>  Sat, 28 Jan 2023 13:46:49 +0800
+ -- Han Gao <rabenda.cn@gmail.com>  Mon, 29 Jun 2026 13:49:28 +0800
+
+ruyi (0.50.0-1) unstable; urgency=medium
+
+  * New upstream version 0.50.0
+  * d/control: add dependencies to fix test failures.
+
+ -- Han Gao <rabenda.cn@gmail.com>  Fri, 26 Jun 2026 03:44:09 +0800
+
+ruyi (0.49.0-2~bpo13+1) trixie-backports; urgency=medium
+
+  * Rebuild for trixie-backports.
+
+ -- Han Gao <rabenda.cn@gmail.com>  Sun, 14 Jun 2026 20:08:11 +0800
+
+ruyi (0.49.0-2) unstable; urgency=medium
+
+  * d/control: Add missing runtime dependencies
+
+ -- Han Gao <rabenda.cn@gmail.com>  Thu, 11 Jun 2026 21:09:31 +0800
+
+ruyi (0.49.0-1) unstable; urgency=medium
+
+  * Initial release. (Closes: #1111438)
+
+ -- Han Gao <rabenda.cn@gmail.com>  Sun, 07 Jun 2026 22:14:53 +0800

@@ -1,0 +1,5 @@
+Version: 5
+Template: GitHub
+Owner: ruyisdk
+Project: ruyi
+Uversionmangle: s/^(.*(?:rc|alpha|beta|pre).*)$/~$1/i

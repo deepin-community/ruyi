@@ -1,4 +1,22 @@
-#!/usr/bin/make -f
+#! /usr/bin/make -f
+
+include /usr/share/dpkg/default.mk
+
+export DH_VERBOSE=1
+
+export PYBUILD_NAME=ruyi
 
 %:
-	dh $@
+	dh $@ --buildsystem=pybuild --with bash-completion
+
+override_dh_auto_install:
+	dh_auto_install
+	dh_install debian/config.toml usr/share/ruyi/
+
+execute_before_dh_clean:
+	rm -rf ruyi/mux/.gitignore
+	dh_auto_clean
+
+execute_before_dh_installman:
+	txt2man -s 1 -v "ruyi" -t "ruyi" \
+	-r "$(VERSION)" -d "$(DEBDATE)" debian/manpage/ruyi.txt > debian/manpage/ruyi.1
